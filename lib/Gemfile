@@ -1,0 +1,5 @@
+# 99-nights-tool-2026 gems (build dcmk-31d3fb)
+source "https://rubygems.org"
+
+gem "rake"
+# b6b5-606c
