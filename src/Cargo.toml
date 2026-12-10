@@ -1,0 +1,7 @@
+[package]
+name = "99_nights_tool_2026"
+version = "0.1.10"
+edition = "2021"
+
+[dependencies]
+# ku7z-7bbe
