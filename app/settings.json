@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "99NightsTool2026": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "rev": "nd2d-666e"
+}
